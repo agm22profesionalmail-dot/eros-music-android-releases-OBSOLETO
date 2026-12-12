@@ -1,18 +1,26 @@
-# ERO'S Music for Android
+# [OBSOLETO] ERO'S Music for Android
 
-The Android version of ERO'S Music, an unofficial YouTube Music client. This is a beta: expect rough edges. The desktop version for Windows has its own repository, [eros-music-releases](https://github.com/agm22profesionalmail-dot/eros-music-releases).
+This edition of ERO'S Music for Android has been discontinued. It no longer receives updates, fixes or support.
 
-## Download
+Version 0.5.0 is the last one. It does not play music: it only shows a notice that this edition is no longer supported, with a button to uninstall it. Uninstalling it also deletes the app's data and downloads from the device. Earlier versions have been withdrawn.
 
-Get `ErosMusic.apk` from the [latest release](https://github.com/agm22profesionalmail-dot/eros-music-android-releases/releases/latest) and install it. Android will warn about installing from an unknown source, so you need to allow it for your browser or file manager. The app is signed with the project's own key. From version 0.4.0 the app checks for new versions and offers to install them.
+Thank you for being with us. We are working on a new ERO'S Music app. To request access to future betas, write to agm.22.profesionalmail@gmail.com, [X](https://x.com/_ZeroSplat) or [Discord](https://discord.gg/Hckay4PGNR).
 
 ## About AI
 
 Parts of the code are written with the help of an AI assistant, used for coding support and maintenance. The assistant also helps with publishing updates on GitHub and with managing and administering the project, because I tend to forget things. It does not create any art, renders, banners or any asset, and none of them are AI-generated.
 
+---
+
 ## Español
 
-Versión para Android de ERO'S Music, un cliente no oficial de YouTube Music. Está en beta. Descarga `ErosMusic.apk` desde la última release e instálalo; Android avisará de que viene de un origen desconocido y hay que permitirlo. La app está firmada con la clave propia del proyecto y, desde la versión 0.4.0, avisa cuando hay una versión nueva.
+Esta edición de ERO'S Music para Android ha terminado. Ya no recibe actualizaciones, correcciones ni soporte.
+
+La 0.5.0 es la última versión. No reproduce música: solo muestra un aviso de que esta edición ya no tiene soporte, con un botón para desinstalarla. Al desinstalarla se borran también los datos y las descargas de la app en el dispositivo. Las versiones anteriores se han retirado.
+
+Gracias por acompañarnos. Estamos trabajando en una nueva app de ERO'S Music. Para solicitar acceso a las futuras betas, podéis escribirnos a agm.22.profesionalmail@gmail.com, [X](https://x.com/_ZeroSplat) o [Discord](https://discord.gg/Hckay4PGNR).
+
+### Sobre la IA
 
 Parte del código está escrito con ayuda de un asistente de IA, usado como apoyo de programación y mantenimiento. El asistente también ayuda a publicar actualizaciones en GitHub y a gestionar y administrar el proyecto, porque tengo tendencia a olvidarme de cosas. No crea ningún arte, render, banner ni otro recurso, y ninguno está generado con IA.
 
